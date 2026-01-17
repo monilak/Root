@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Nano Banana Photo Editor",
+  "description": "A high-end AI photo editing application powered by Gemini 2.5 Flash Image, allowing users to transform images using natural language prompts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
